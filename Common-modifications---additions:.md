@@ -18,10 +18,10 @@ These patches are intended to go in custom.css
 ## Center any element in pane:
 
 ```
-	.search-box /*or your item name*/
-	{
-		margin: 0 auto;
-	}
+.search-box /*or your item name*/
+{
+	margin: 0 auto;
+}
 ```
 
 ## Add an scroll to top button
