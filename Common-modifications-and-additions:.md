@@ -4,14 +4,9 @@ These patches are intended to go in custom.css
 
 ```
 #right-container {
-	width: 20%;
-	padding: 0 0vw 0;
-	margin-left: 0vw;
-/* Uncomment this if you want sticky behavior
 	position: sticky;
 	top: 0;
 	align-self: flex-start;
-*/
 }
 ```
 
