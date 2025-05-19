@@ -15,7 +15,7 @@ These patches are intended to go in custom.css
 }
 ```
 
-### Center any element in pane:
+## Center any element in pane:
 
 ```
 	.search-box /*or your item name*/
@@ -24,7 +24,7 @@ These patches are intended to go in custom.css
 	}
 ```
 
-### Add an scroll to top button
+## Add an scroll to top button
 html:
 ```html
 <a href="#main-container" class="scrolltotop"></a>
