@@ -4,6 +4,6 @@ You can request that your website be added by submitting a petition at [Tessera/
 
 | Type | Website   | Code repository   |
 |------|-----------|-------------------|
-| Blog | [Zariep's blog](https://itszariep.github.io) | [Github/ItsZariep/itszariep.github.io](https://github.com/ItsZariep/itszariep.github.io) |
+| Youtuber Blog | [Zariep's blog](https://itszariep.github.io) | [Github/ItsZariep/itszariep.github.io](https://github.com/ItsZariep/itszariep.github.io) |
 | Book | [EAFPG-C](https://itszariep.github.io/easy_and_fast_programming_guide_for_c_language/) | [Github/ItsZariep/eafpg-c](https://github.com/ItsZariep/easy_and_fast_programming_guide_for_c_language) |
-| Youtuber blog | [Tessera Website](https://itszariep.github.io/Tessera/)| [GitHub/ItsZariep/Tessera](https://github.com/ItsZariep/Tessera/tree/gh-pages) |
+| blog | [Tessera Website](https://itszariep.github.io/Tessera/)| [GitHub/ItsZariep/Tessera](https://github.com/ItsZariep/Tessera/tree/gh-pages) |
