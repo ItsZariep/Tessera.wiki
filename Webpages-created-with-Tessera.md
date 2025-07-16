@@ -19,4 +19,8 @@ You can request that your website be added by submitting a petition at [Tessera/
 |-----------|-------------------|
 | [EAFPG-C](https://itszariep.github.io/easy_and_fast_programming_guide_for_c_language/) | [Github/ItsZariep/eafpg-c](https://github.com/ItsZariep/easy_and_fast_programming_guide_for_c_language) |
 
+## Work folders
 
+| Website   | Code repository   |
+|-----------|-------------------|
+| [Zariep's folder](https://itszariep.codeberg.page) | [Codeberg/ItsZariep/pages-jekyll](https://codeberg.org/ItsZariep/pages-jekyll) |
